@@ -50,6 +50,8 @@ O SSD será utilizado para o sistema, aplicação, banco ativo e modelos frequen
 - Painel mobile de configurações e histórico.
 - Backup automático e estatísticas básicas.
 
+O procedimento manual de backup e a restauração verificada são obrigatórios para a versão 1.0; a automatização periódica permanece P1.
+
 ### P2 — Fora do escopo inicial
 
 - Interface gráfica elaborada no notebook.
@@ -59,4 +61,4 @@ O SSD será utilizado para o sistema, aplicação, banco ativo e modelos frequen
 - Controle de outros computadores.
 
 ## Indicadores de utilidade
-Durante duas semanas de uso, registrar tarefas planejadas/concluídas, lembretes perdidos e cobranças dispensadas. Comparar com uma semana de referência; metas pessoais serão definidas com o usuário.
+Durante duas semanas de uso, registrar tarefas planejadas/concluídas, lembretes perdidos e cobranças dispensadas. Comparar com uma semana de referência; metas pessoais serão definidas com o usuário. A coleta inicial poderá ser manual, sem depender da implementação completa de estatísticas.

@@ -1,14 +1,15 @@
 # Arquitetura preliminar
 
-## Arquitetura preliminar
+## Diagrama de componentes
 ```mermaid
 flowchart TD
-    V[Usuário / microfone] --> A[Ativação e reconhecimento de voz]
+    U[Usuário / microfone] --> A[Ativação e reconhecimento de voz]
     C[Celular / painel web] --> N[Núcleo MIMIR / Python / FastAPI]
     A --> N
     N <--> I[IA local / Ollama]
-    N <--> D[SQLite]
-    N <--> G[Google Tasks e Calendar]
+    N --> X[Validação e autorização de intenções]
+    X <--> D[SQLite]
+    X <--> G[Google Tasks e Calendar]
     D --> S[Agendador e sistema proativo]
     S --> N
     N --> T[Síntese de voz]
@@ -33,15 +34,15 @@ O núcleo será independente do modelo de linguagem. Alarmes, temporizadores e a
 | Agendamento | APScheduler | Candidato |
 | Integrações | Google Tasks API / Google Calendar API | Validar OAuth e sincronização |
 | Serviço automático | systemd | Planejado |
-| Versionamento | Git / GitHub | Planejado |
+| Versionamento | Git / GitHub | Configurado |
 
 A assinatura do ChatGPT não será considerada uma fonte de créditos da API OpenAI. Serviços externos de IA gratuitos podem ser avaliados futuramente, mas não serão dependência obrigatória.
 
 ## Execução e contingência
-O roteador tenta comandos determinísticos primeiro; o LLM retorna intenção estruturada validada por esquema e lista de ações permitidas. Sem LLM, comandos básicos, alarmes, foco e controle continuam ativos. Sem internet, cache e fila local permanecem disponíveis. Sem áudio, painel/texto é contingência, não substituto definitivo da ativação por voz.
+O roteador tenta comandos determinísticos primeiro; o LLM retorna intenção estruturada validada por esquema e lista de ações permitidas. Uma camada de validação e autorização confere intenção, parâmetros e permissões antes da execução. Confirmação de intenção não autentica a identidade do interlocutor. Sem LLM, comandos básicos, alarmes, foco e controle continuam ativos. Sem internet, cache e fila local permanecem disponíveis, sujeitos à validade do cache e à suspensão das cobranças dependentes de estado remoto. Sem áudio, painel/texto é contingência, não substituto definitivo da ativação por voz.
 
 ## Operação
-Monólito modular Python. Um agendador ativo; lembretes persistidos no SQLite e reconciliados na inicialização. systemd com reinício limitado, logs e diagnóstico. Validar áudio antes/depois do login; serviço de usuário com sessão dedicada se necessário. Tela pode apagar, mas suspensão deve ser evitada durante funcionamento. Não prometer alarmes com máquina desligada.
+Monólito modular Python. Um agendador ativo; lembretes persistidos no SQLite e reconciliados na inicialização. O sistema controla a validade do cache e mantém o instante da última sincronização completa. Falhas de armazenamento e banco devem ser diagnosticadas; suspender operações de escrita sem garantia de persistência. systemd com tentativas de reinício limitadas, logs sem segredos e diagnóstico. Componentes indisponíveis podem resultar em funcionamento parcial, sem confirmar ações não realizadas. Validar áudio antes/depois do login; serviço de usuário com sessão dedicada se necessário. Tela pode apagar, mas suspensão deve ser evitada durante funcionamento. Não prometer alarmes com máquina desligada. Recuperação deve usar tentativas limitadas e preservar dados.
 
 ## Decisões
 - [IA local](adr/0001-local-ai.md)

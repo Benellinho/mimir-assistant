@@ -20,11 +20,23 @@
 
 Cronograma provisório, sujeito à disponibilidade semanal e aos resultados das provas de conceito.
 
+Para avaliar utilidade, reservar a semana de referência de 15/02 a 21/02, a primeira semana de uso de 22/02 a 28/02 e a segunda semana de uso de 01/03 a 07/03. Estabilização de 08/03 a 14/03. Esse período pressupõe uma versão suficientemente funcional até 22/02; se isso não ocorrer, registrar o atraso e não declarar a avaliação concluída.
+
 ## Backlog imediato
 - [x] Escolher nome definitivo: MIMIR.
-- [ ] Criar repositório no GitHub.
-- [ ] Revisar requisitos e regras de negócio.
-- [ ] Realizar backup e testar Linux por mídia inicializável antes de instalar.
+- [x] Preparar documentação inicial.
+- [x] Realizar primeira auditoria documental.
+- [x] Preparar documentação v0.2.
+- [x] Criar repositório no GitHub.
+- [x] Configurar Git e branches `main` e `develop`.
+- [x] Instalar e autenticar GitHub CLI.
+- [x] Criar e vincular GitHub Projects ao repositório.
+- [x] Realizar segunda auditoria documental.
+- [x] Atualizar documentação v0.3 após revisão efetiva dos arquivos.
+- [ ] Configurar labels e milestones.
+- [ ] Criar issues e organizar backlog.
+- [x] Revisar requisitos e regras de negócio na documentação v0.3.
+- [ ] Realizar e verificar backup e restauração; testar Linux por mídia inicializável antes de instalar.
 - [ ] Validar Wi-Fi, áudio, microfone, suspensão e drivers NVIDIA.
 - [ ] Testar Ollama e modelos pequenos; comparar llama.cpp somente se necessário.
 - [ ] Medir RAM, VRAM, temperatura e latência com IA e áudio simultâneos.
@@ -46,7 +58,27 @@ Cronograma provisório, sujeito à disponibilidade semanal e aos resultados das 
 Ainda estão pendentes: disponibilidade semanal, modelo de IA, política detalhada de cobranças, estratégia de sincronização offline e metas de desempenho. Nenhuma integração foi implementada ou validada até o momento.
 
 ## Dependências e esforço
-Backup verificado → Linux → PoCs → arquitetura consolidada → núcleo → persistência → Google/voz → IA → proatividade → celular → testes. Estimativa inicial não validada: 6–10 h/semana (78–130 h no total); confirmar disponibilidade. Antecipar OAuth e ativação de voz nas PoCs. Se faltar tempo, adiar P1/P2, não segurança nem confiabilidade.
+Backup verificado → Linux → PoCs → arquitetura consolidada → núcleo → persistência → Google/voz → IA → proatividade → celular → testes. Disponibilidade de 6–10 h/semana permanece hipótese não confirmada pelo usuário. Diferenciar horas de trabalho de períodos de observação ou uso cotidiano.
+
+Estimativa preliminar de esforço, ainda não validada e a reavaliar após as PoCs:
+
+| Entrega | Horas estimadas |
+|---|---:|
+| Documentação e organização do projeto | 4 |
+| Backup e preparação do Linux | 6 |
+| Provas de conceito | 12 |
+| Arquitetura e núcleo | 8 |
+| Persistência e agendamento | 9 |
+| Integrações Google | 12 |
+| Comunicação por voz | 10 |
+| Integração com IA | 8 |
+| Sistema proativo | 8 |
+| Painel mobile e segurança | 10 |
+| Testes e estabilização | 13 |
+| Contingência | 15 |
+| **Total estimado** | **115** |
+
+As 115 horas estimam esforço de execução, não o tempo corrido necessário para as semanas de observação e utilização cotidiana. Antecipar OAuth e ativação de voz nas PoCs. Se faltar tempo, adiar P1/P2, não segurança nem confiabilidade.
 
 ## Entregas
 v0.1 texto; v0.2 tarefas e lembretes; v0.3 voz; v0.4 IA; v0.5 proatividade; v0.6 celular; v0.9 testes; v1.0 em 15/03/2027.

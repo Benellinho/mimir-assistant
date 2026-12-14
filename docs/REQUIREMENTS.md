@@ -18,8 +18,10 @@
 | RF13 | Armazenar preferências e histórico | P1 |
 | RF14 | Realizar revisão semanal | P1 |
 | RF15 | Configurar silêncio básico, horários e limites de avisos | P0 |
-| RF17 | Configurar perfis avançados de silêncio e avisos | P1 |
 | RF16 | Realizar backup dos dados locais | P1 |
+| RF17 | Configurar perfis avançados de silêncio e avisos | P1 |
+
+RF16 corresponde à automatização de backup (P1). Para a versão 1.0, o procedimento manual de backup e restauração verificado é obrigatório conforme [SECURITY.md](SECURITY.md).
 
 MVP: produto mínimo viável.
 
@@ -34,13 +36,20 @@ MVP: produto mínimo viável.
 | RNF06 | Proteger credenciais OAuth, autenticar o painel e não expor serviços diretamente à internet. |
 | RNF07 | Separar lógica de negócio, integrações e modelo de IA, permitindo substituições. |
 | RNF08 | Registrar erros sem expor segredos ou informações pessoais desnecessárias. |
+| RNF09 | Recuperar falhas com diagnóstico e reinício limitado, sem perda ou sobrescrita insegura de dados. |
+| RNF10 | Usar America/Sao_Paulo para interpretação local e UTC para instantes persistidos, preservando datas sem horário. |
 
 Metas numéricas de latência, memória e qualidade de voz serão definidas após os testes de desempenho.
 
 ## Complementos
-- RF05: consultar cache e registrar operações pendentes offline; distinguir confirmação local da remota.
+- RF01: critérios provisórios para palavra de ativação estão em [TECHNICAL_VALIDATION.md](TECHNICAL_VALIDATION.md); alternativa manual como contingência e alternativa por voz a avaliar.
+- RF05: consultar cache, registrar operações pendentes offline, distinguir confirmação local da remota, aplicar validade do cache, reconciliar alterações externas e sinalizar conflitos.
 - RF06: consulta somente leitura, incluindo ocorrências recorrentes, eventos de dia inteiro e simultâneos; excluir cancelados.
 - RF07/RF10/RF11: alarmes, temporizadores e controle de escuta independentes do LLM.
-- RNF09: recuperar falhas com diagnóstico e reinício limitado.
-- RNF10: usar America/Sao_Paulo para interpretação local e UTC para instantes persistidos.
+- RF09: aplicar limites diários de cobranças e adiamentos definidos provisoriamente na RN01.
+- RF11: painel com autenticação e sessões revogáveis.
+- RF15: escuta, política de saída de áudio e cobranças proativas independentes.
+- RNF04: exigir restauração verificada de dados essenciais.
+- RNF06: autorizar operações sensíveis e proteger o painel conforme [SECURITY.md](SECURITY.md).
+- RNF09: tratar armazenamento cheio, falha de gravação e corrupção do banco com recuperação controlada.
 - Ver critérios em [ACCEPTANCE_CRITERIA.md](ACCEPTANCE_CRITERIA.md).

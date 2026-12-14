@@ -2,11 +2,13 @@
 
 > Central pessoal de organização e produtividade, com inteligência artificial local, interação por voz e controle pelo celular.
 
-**Status:** planejamento e validação técnica  
-**Versão-alvo:** 1.0  
-**Data-alvo:** 15/03/2027  
-**Nome do assistente:** MIMIR  
-**Repositório sugerido:** `mimir-assistant`  
+**Status:** planejamento concluído; preparação e validação técnica pendentes<br>
+**Versão da documentação:** 0.3<br>
+**Versão da aplicação:** pré-desenvolvimento<br>
+**Versão-alvo da aplicação:** 1.0.0<br>
+**Data-alvo:** 15/03/2027<br>
+**Nome do assistente:** MIMIR<br>
+**Repositório:** `mimir-assistant`<br>
 **Frase de ativação proposta:** “Ei, Mimir” (sujeita a testes)
 
 O nome é inspirado em Mimir, de God of War, um companheiro que oferece conhecimento, conselhos e orientação. Para o projeto, a sigla MIMIR representa *Modular Intelligent Memory and Information Resource*.
@@ -29,13 +31,13 @@ O projeto prioriza a redução da carga mental e da procrastinação, sem criar 
 - [Auditoria e rastreabilidade](docs/AUDIT.md)
 
 ## Situação
-Documentação v0.2; nenhuma implementação ou PoC validada. Próximo passo: revisar propostas e preparar backup do notebook.
+Documentação v0.3, incorporando a segunda auditoria. Git e GitHub estão configurados; as branches `main` e `develop` existem. O GitHub Projects foi criado e vinculado ao repositório. A configuração de issues, labels e milestones ainda está pendente. Nenhuma implementação ou prova de conceito foi validada. Próximos passos: organizar o backlog, realizar e verificar o backup, instalar o Linux e executar as provas de conceito.
 
 ## Instalação e execução
 Em desenvolvimento. As instruções serão adicionadas após a validação do ambiente e implementação do primeiro protótipo.
 
 ## Licença
-A definir antes de distribuir o projeto publicamente. Dependências e modelos deverão ter suas licenças verificadas separadamente.
+O repositório é público, mas a licença de distribuição do projeto ainda não foi definida. Dependências, modelos e vozes deverão ter suas licenças verificadas separadamente.
 
 ---
 
