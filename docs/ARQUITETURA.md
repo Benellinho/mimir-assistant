@@ -45,6 +45,6 @@ O roteador tenta comandos determinísticos primeiro; o LLM retorna intenção es
 Monólito modular Python. Um agendador ativo; lembretes persistidos no SQLite e reconciliados na inicialização. O sistema controla a validade do cache e mantém o instante da última sincronização completa. Falhas de armazenamento e banco devem ser diagnosticadas; suspender operações de escrita sem garantia de persistência. systemd com tentativas de reinício limitadas, logs sem segredos e diagnóstico. Componentes indisponíveis podem resultar em funcionamento parcial, sem confirmar ações não realizadas. Validar áudio antes/depois do login; serviço de usuário com sessão dedicada se necessário. Tela pode apagar, mas suspensão deve ser evitada durante funcionamento. Não prometer alarmes com máquina desligada. Recuperação deve usar tentativas limitadas e preservar dados.
 
 ## Decisões
-- [IA local](adr/0001-local-ai.md)
-- [Persistência](adr/0002-data-persistence.md)
-- [Google](adr/0003-google-integration.md)
+- [IA local](adr/0001-ia-local.md)
+- [Persistência](adr/0002-persistencia-dados.md)
+- [Google](adr/0003-integracao-google.md)

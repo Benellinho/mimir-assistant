@@ -20,15 +20,15 @@ Transformar um notebook secundário em um assistente virtual dedicado, capaz de 
 O projeto prioriza a redução da carga mental e da procrastinação, sem criar mais uma plataforma de organização que precise ser administrada manualmente. O notebook será a central de processamento e interação por voz; o celular será o painel de controle.
 
 ## Documentação
-- [Visão, hardware e escopo](docs/VISION.md)
-- [Requisitos](docs/REQUIREMENTS.md)
-- [Regras de negócio](docs/BUSINESS_RULES.md)
-- [Arquitetura e stack](docs/ARCHITECTURE.md)
-- [Cronograma e backlog](docs/ROADMAP.md)
-- [Critérios de aceitação](docs/ACCEPTANCE_CRITERIA.md)
-- [Provas de conceito](docs/TECHNICAL_VALIDATION.md)
-- [Segurança e privacidade](docs/SECURITY.md)
-- [Auditoria e rastreabilidade](docs/AUDIT.md)
+- [Visão, hardware e escopo](docs/VISAO.md)
+- [Requisitos](docs/REQUISITOS.md)
+- [Regras de negócio](docs/REGRAS_NEGOCIO.md)
+- [Arquitetura e stack](docs/ARQUITETURA.md)
+- [Cronograma e backlog](docs/CRONOGRAMA.md)
+- [Critérios de aceitação](docs/CRITERIOS_ACEITACAO.md)
+- [Provas de conceito](docs/VALIDACAO_TECNICA.md)
+- [Segurança e privacidade](docs/SEGURANCA.md)
+- [Auditoria e rastreabilidade](docs/AUDITORIA.md)
 
 ## Situação
 Documentação v0.3, incorporando a segunda auditoria. Git e GitHub estão configurados; as branches `main` e `develop` existem. O GitHub Projects foi criado e vinculado ao repositório. A configuração de issues, labels e milestones ainda está pendente. Nenhuma implementação ou prova de conceito foi validada. Próximos passos: organizar o backlog, realizar e verificar o backup, instalar o Linux e executar as provas de conceito.

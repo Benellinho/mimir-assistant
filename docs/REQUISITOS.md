@@ -21,7 +21,7 @@
 | RF16 | Realizar backup dos dados locais | P1 |
 | RF17 | Configurar perfis avançados de silêncio e avisos | P1 |
 
-RF16 corresponde à automatização de backup (P1). Para a versão 1.0, o procedimento manual de backup e restauração verificado é obrigatório conforme [SECURITY.md](SECURITY.md).
+RF16 corresponde à automatização de backup (P1). Para a versão 1.0, o procedimento manual de backup e restauração verificado é obrigatório conforme [SEGURANCA.md](SEGURANCA.md).
 
 MVP: produto mínimo viável.
 
@@ -42,7 +42,7 @@ MVP: produto mínimo viável.
 Metas numéricas de latência, memória e qualidade de voz serão definidas após os testes de desempenho.
 
 ## Complementos
-- RF01: critérios provisórios para palavra de ativação estão em [TECHNICAL_VALIDATION.md](TECHNICAL_VALIDATION.md); alternativa manual como contingência e alternativa por voz a avaliar.
+- RF01: critérios provisórios para palavra de ativação estão em [VALIDACAO_TECNICA.md](VALIDACAO_TECNICA.md); alternativa manual como contingência e alternativa por voz a avaliar.
 - RF05: consultar cache, registrar operações pendentes offline, distinguir confirmação local da remota, aplicar validade do cache, reconciliar alterações externas e sinalizar conflitos.
 - RF06: consulta somente leitura, incluindo ocorrências recorrentes, eventos de dia inteiro e simultâneos; excluir cancelados.
 - RF07/RF10/RF11: alarmes, temporizadores e controle de escuta independentes do LLM.
@@ -50,6 +50,6 @@ Metas numéricas de latência, memória e qualidade de voz serão definidas apó
 - RF11: painel com autenticação e sessões revogáveis.
 - RF15: escuta, política de saída de áudio e cobranças proativas independentes.
 - RNF04: exigir restauração verificada de dados essenciais.
-- RNF06: autorizar operações sensíveis e proteger o painel conforme [SECURITY.md](SECURITY.md).
+- RNF06: autorizar operações sensíveis e proteger o painel conforme [SEGURANCA.md](SEGURANCA.md).
 - RNF09: tratar armazenamento cheio, falha de gravação e corrupção do banco com recuperação controlada.
-- Ver critérios em [ACCEPTANCE_CRITERIA.md](ACCEPTANCE_CRITERIA.md).
+- Ver critérios em [CRITERIOS_ACEITACAO.md](CRITERIOS_ACEITACAO.md).
